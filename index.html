@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Schichtübergabe · MechatronikerDev</title>
+<meta name="description" content="Schichtübergabe in der Instandhaltung: Zustand jeder Anlage, offene Punkte, Störungen und Sicherheitshinweise strukturiert an die nächste Schicht übergeben und bestätigen lassen.">
+<meta name="theme-color" content="#16191d">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gemeinsam/werkzeug.css?v=7">
+</head>
+<body>
+<header class="kopf">
+  <div class="rahmen kopf-innen">
+    <div>
+      <p class="kennung">Instandhaltung · Übergabe mit Bestätigung</p>
+      <h1>Schichtübergabe</h1>
+      <p class="unter" id="untertitel">Offene Punkte und Anlagenzustand sauber an die nächste Schicht übergeben</p>
+    </div>
+    <nav id="nav" class="modul-nav" hidden>
+      <a href="#" data-view="liste">Übergaben</a>
+      <a href="#neu" data-view="neu" data-recht="wartung">+ Übergabe</a>
+    </nav>
+  </div>
+</header>
+<main class="rahmen" id="inhalt"></main>
+<footer class="rahmen fuss">
+  <p>Die Übergabe gilt erst, wenn die nächste Schicht sie mit eigenem Namen übernommen hat. Danach ist sie nicht mehr änderbar. Freigeschaltete Anlagen und laufende Störungen werden aus den anderen Werkzeugen angezeigt, wenn du angemeldet bist.</p>
+</footer>
+<script src="/gemeinsam/werkzeug.js?v=2"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
